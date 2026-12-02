@@ -6,10 +6,10 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
-    <title>Cerebra — Institute of Neurosurgery</title>
+    <title>Synapse — Institute of Neurosurgery</title>
     <meta
       name="description"
-      content="Cerebra is a neurosurgical institute where precision meets the mind — brain, spine and skull-base surgery, guided by technology and driven by the principle that time is brain."
+      content="Synapse is a neurosurgical institute where precision meets the mind — brain, spine and skull-base surgery, guided by technology and driven by the principle that time is brain."
     />
     <meta name="theme-color" content="#060606" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -2483,7 +2483,7 @@
           letter-spacing: -0.035em;
         }
       }
-      /* Cerebra chatbot: header, quick actions and composer spacing only */
+      /* Synapse chatbot: header, quick actions and composer spacing only */
       #aria .mn,
       #aria #log {
         min-height: 0;
@@ -2629,7 +2629,7 @@
             d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"
           />
           <circle cx="24" cy="24" r="3.2" fill="#060606" /></svg
-        >Cerebra
+        >Synapse
       </div>
       <p>Initialising neural field.</p>
       <div class="prog">
@@ -2650,7 +2650,7 @@
               d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"
             />
             <circle cx="24" cy="24" r="3.2" fill="#060606" /></svg
-          >Cerebra <span class="serif muted">Institute</span>
+          >Synapse <span class="serif muted">Neuro Hospital</span>
         </button>
         <div class="tabs glass" role="tablist" aria-label="Sections" id="tabs">
           <span id="ind"></span>
@@ -2710,8 +2710,8 @@
                 Book a consultation<span class="bd">→</span></button
               ><button class="pill outline" data-go="expertise">
                 Explore expertise</button
-              ><button class="pill ai" id="askAria" aria-label="Open Cerebra AI chat">
-                <span class="aid"></span>Talk to Cerebra AI<span class="spk">✦</span>
+              ><button class="pill ai" id="askAria" aria-label="Open Synapse AI chat">
+                <span class="aid"></span>Talk to Synapse AI<span class="spk">✦</span>
               </button>
             </div>
             <div data-r class="muted" style="font-size: 0.875rem">
@@ -2740,7 +2740,7 @@
           <i id="rf"></i><b style="top: -4px">I</b><b style="top: 25%">II</b
           ><b style="top: 55%">III</b><b style="top: 80%">IV</b>
         </div>
-        <div class="mark" id="mark">CEREBRA</div>
+        <div class="mark" id="mark">SYNAPSE</div>
       </section>
 
       <section class="panel" id="p-expertise" role="tabpanel">
@@ -2929,7 +2929,7 @@
               <div class="info" data-r>
                 <span>Hours: Mon–Sat 8am–7pm · Emergency 24/7</span
                 ><span>Neuro Tower, Level 6 — address placeholder</span
-                ><span>care@cerebra.example</span>
+                ><span>care@synapse.example</span>
               </div>
             </div>
             <div class="s7">
@@ -2984,12 +2984,12 @@
       </section>
     </main>
     <footer>
-      <span>© 2025 Cerebra Institute of Neurosurgery</span>
+      <span>© 2025 Synapse Institute of Neurosurgery</span>
       <div class="dots" id="dots"></div>
       <span id="fr">Scroll to scrub ↓</span>
     </footer>
     <nav class="dock" id="dock" aria-label="Sections"></nav>
-    <button id="orb" aria-label="Open Cerebra AI">
+    <button id="orb" aria-label="Open Synapse AI">
       <svg
         width="26"
         height="26"
@@ -3003,12 +3003,12 @@
         /></svg
       ><i></i>
     </button>
-    <div id="aria" role="dialog" aria-label="Cerebra AI, patient concierge">
+    <div id="aria" role="dialog" aria-label="Synapse AI, patient concierge">
       <canvas id="nc"></canvas><i class="aur a1"></i><i class="aur a2"></i>
 
       <div class="mn">
         <div class="tb">
-          <span class="dot"></span><b>Cerebra AI</b
+          <span class="dot"></span><b>Synapse AI</b
           ><span>Neurological health assistant · replies instantly</span
           ><span class="gp"></span
           ><button id="nc2" aria-label="New chat">＋</button
@@ -3035,9 +3035,9 @@
               </svg></button
             ><input
               id="ci"
-              placeholder="Ask Cerebra AI"
+              placeholder="Ask Synapse AI"
               autocomplete="off"
-              aria-label="Message Cerebra AI"
+              aria-label="Message Synapse AI"
             /><input id="chatFile" type="file" accept="image/png,image/jpeg,image/webp,.txt,.md,.csv,application/pdf,.pdf" hidden /><button type="button" class="ib" id="voiceChat" aria-label="Voice input" title="Dictate a message">
               <svg
                 width="20"
@@ -3926,7 +3926,7 @@
             else lastUser.content += " [A medical report image was attached for review.]";
           }
           chatAttachment = null;
-          $("#ci").placeholder = "Ask Cerebra AI";
+          $("#ci").placeholder = "Ask Synapse AI";
           const answerOptions = getAnswerOptions();
           if (answerOptions) chip(answerOptions.map((option) => [option]));
           else chip(MAIN);
@@ -4007,7 +4007,7 @@
           }
           $("#ci").focus();
         } catch (error) {
-          $("#ci").placeholder = "Ask Cerebra AI";
+          $("#ci").placeholder = "Ask Synapse AI";
           addText(error.message || "I couldn't read that attachment. Try PDF, PNG, JPG, WebP, TXT, MD, or CSV.", "b d");
         } finally {
           $("#ci").disabled = false;
@@ -4028,7 +4028,7 @@
         fa = null;
       const A = $("#aria"),
         HERO =
-          '<div class="hero"><div class="core"><i></i><i></i><i></i></div><h3 class="grad">Hello, I\'m Cerebra AI.</h3><p>Cerebra\'s virtual neurological health assistant. I can help you understand symptoms, reports, and clinic services.</p></div>';
+          '<div class="hero"><div class="core"><i></i><i></i><i></i></div><h3 class="grad">Hello, I\'m Synapse AI.</h3><p>Synapse\'s virtual neurological health assistant. I can help you understand symptoms, reports, and clinic services.</p></div>';
       const P = [
         [0, 0],
         [33, 0],
@@ -4092,7 +4092,7 @@
         chatHistory = [];
         chatAttachment = null;
         symptomFlow = false;
-        $("#ci").placeholder = "Ask Cerebra AI";
+        $("#ci").placeholder = "Ask Synapse AI";
         firstUser = false;
         chips.classList.remove("strip");
         A.classList.add("empty");
@@ -4286,7 +4286,7 @@
       document.body.append(rim);
       const hint = document.createElement("div");
       hint.id = "hint";
-      hint.innerHTML = "<i></i>Keep scrolling to wake Cerebra AI <b>↓</b>";
+      hint.innerHTML = "<i></i>Keep scrolling to wake Synapse AI <b>↓</b>";
       document.body.append(hint);
       function render() {
         const p = Math.max(0, cp),
