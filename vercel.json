@@ -1,15 +1,10 @@
+
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "server.mjs",
-      "use": "@vercel/node"
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "server.mjs": {
+      "includeFiles": "**/*",
+      "maxDuration": 300
     }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "server.mjs"
-    }
-  ]
+  }
 }
